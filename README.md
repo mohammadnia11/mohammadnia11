@@ -23,7 +23,7 @@
 ## 👋 About me
 
 <p align="justify">
-I'm a researcher in the group of <a href="https://tanyenjoe.com/">Prof. TAN Yen Joe</a> at the
+I'm a <b>postdoctoral researcher</b> in the group of <a href="https://tanyenjoe.com/">Prof. TAN Yen Joe</a> at the
 <a href="https://www.ees.cuhk.edu.hk/">Department of Earth and Environmental Sciences, CUHK</a> (Hong Kong),
 with a PhD in Earth Sciences from The University of Hong Kong. I use <b>satellite radar interferometry (InSAR)</b>
 to measure millimetre-scale motion of the ground, and <b>geodetic, thermodynamic and petrological modelling</b>
