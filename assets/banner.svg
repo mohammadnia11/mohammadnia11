@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="Mohammadhossein Mohammadnia - InSAR and volcano geodesy">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#16233b"/>
+    </linearGradient>
+    <radialGradient id="fringe" cx="0.5" cy="0.5" r="0.085" spreadMethod="repeat" gradientUnits="objectBoundingBox">
+      <stop offset="0.0000" stop-color="#ff3838"><animate attributeName="stop-color" values="#ff3838;#ff389b;#ff38ff;#9b38ff;#3838ff;#389bff;#38ffff;#38ff9b;#38ff38;#9bff38;#ffff38;#ff9b38;#ff3838" dur="7s" repeatCount="indefinite"/></stop><stop offset="0.0833" stop-color="#ff9b38"><animate attributeName="stop-color" values="#ff9b38;#ff3838;#ff389b;#ff38ff;#9b38ff;#3838ff;#389bff;#38ffff;#38ff9b;#38ff38;#9bff38;#ffff38;#ff9b38" dur="7s" repeatCount="indefinite"/></stop><stop offset="0.1667" stop-color="#ffff38"><animate attributeName="stop-color" values="#ffff38;#ff9b38;#ff3838;#ff389b;#ff38ff;#9b38ff;#3838ff;#389bff;#38ffff;#38ff9b;#38ff38;#9bff38;#ffff38" dur="7s" repeatCount="indefinite"/></stop><stop offset="0.2500" stop-color="#9bff38"><animate attributeName="stop-color" values="#9bff38;#ffff38;#ff9b38;#ff3838;#ff389b;#ff38ff;#9b38ff;#3838ff;#389bff;#38ffff;#38ff9b;#38ff38;#9bff38" dur="7s" repeatCount="indefinite"/></stop><stop offset="0.3333" stop-color="#38ff38"><animate attributeName="stop-color" values="#38ff38;#9bff38;#ffff38;#ff9b38;#ff3838;#ff389b;#ff38ff;#9b38ff;#3838ff;#389bff;#38ffff;#38ff9b;#38ff38" dur="7s" repeatCount="indefinite"/></stop><stop offset="0.4167" stop-color="#38ff9b"><animate attributeName="stop-color" values="#38ff9b;#38ff38;#9bff38;#ffff38;#ff9b38;#ff3838;#ff389b;#ff38ff;#9b38ff;#3838ff;#389bff;#38ffff;#38ff9b" dur="7s" repeatCount="indefinite"/></stop><stop offset="0.5000" stop-color="#38ffff"><animate attributeName="stop-color" values="#38ffff;#38ff9b;#38ff38;#9bff38;#ffff38;#ff9b38;#ff3838;#ff389b;#ff38ff;#9b38ff;#3838ff;#389bff;#38ffff" dur="7s" repeatCount="indefinite"/></stop><stop offset="0.5833" stop-color="#389bff"><animate attributeName="stop-color" values="#389bff;#38ffff;#38ff9b;#38ff38;#9bff38;#ffff38;#ff9b38;#ff3838;#ff389b;#ff38ff;#9b38ff;#3838ff;#389bff" dur="7s" repeatCount="indefinite"/></stop><stop offset="0.6667" stop-color="#3838ff"><animate attributeName="stop-color" values="#3838ff;#389bff;#38ffff;#38ff9b;#38ff38;#9bff38;#ffff38;#ff9b38;#ff3838;#ff389b;#ff38ff;#9b38ff;#3838ff" dur="7s" repeatCount="indefinite"/></stop><stop offset="0.7500" stop-color="#9b38ff"><animate attributeName="stop-color" values="#9b38ff;#3838ff;#389bff;#38ffff;#38ff9b;#38ff38;#9bff38;#ffff38;#ff9b38;#ff3838;#ff389b;#ff38ff;#9b38ff" dur="7s" repeatCount="indefinite"/></stop><stop offset="0.8333" stop-color="#ff38ff"><animate attributeName="stop-color" values="#ff38ff;#9b38ff;#3838ff;#389bff;#38ffff;#38ff9b;#38ff38;#9bff38;#ffff38;#ff9b38;#ff3838;#ff389b;#ff38ff" dur="7s" repeatCount="indefinite"/></stop><stop offset="0.9167" stop-color="#ff389b"><animate attributeName="stop-color" values="#ff389b;#ff38ff;#9b38ff;#3838ff;#389bff;#38ffff;#38ff9b;#38ff38;#9bff38;#ffff38;#ff9b38;#ff3838;#ff389b" dur="7s" repeatCount="indefinite"/></stop><stop offset="1.0000" stop-color="#ff3838"><animate attributeName="stop-color" values="#ff3838;#ff389b;#ff38ff;#9b38ff;#3838ff;#389bff;#38ffff;#38ff9b;#38ff38;#9bff38;#ffff38;#ff9b38;#ff3838" dur="7s" repeatCount="indefinite"/></stop>
+    </radialGradient>
+    <radialGradient id="fade" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.95"/>
+      <stop offset="0.55" stop-color="#fff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="m"><ellipse cx="900" cy="190" rx="250" ry="185" fill="url(#fade)"/></mask>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9ecbff" stop-opacity="0.9"/><stop offset="1" stop-color="#9ecbff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="330" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="18" fill="url(#grid)"/>
+  <!-- interferogram: wrapped-phase fringes over an inflating source -->
+  <g mask="url(#m)">
+    <ellipse cx="900" cy="190" rx="250" ry="185" fill="url(#fringe)" transform="rotate(-12 900 190)"/>
+  </g>
+  <!-- volcano silhouette -->
+  <path d="M700 330 C790 300 850 228 884 200 Q900 190 916 200 C950 228 1010 300 1100 330 Z" fill="#0b1220" fill-opacity="0.38"/>
+  <!-- satellite + line of sight -->
+  <g transform="translate(1085 46) rotate(-25)">
+    <rect x="-30" y="-6" width="22" height="12" fill="#5b7bb6" stroke="#cfe1ff" stroke-width="1"/>
+    <rect x="8" y="-6" width="22" height="12" fill="#5b7bb6" stroke="#cfe1ff" stroke-width="1"/>
+    <rect x="-8" y="-9" width="16" height="18" rx="2" fill="#e6edf7"/>
+  </g>
+  <path d="M1068 66 L906 186" stroke="url(#beam)" stroke-width="2" stroke-dasharray="6 6">
+    <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.2s" repeatCount="indefinite"/>
+  </path>
+  <!-- text -->
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="78" fill="#9ecbff" font-size="16" letter-spacing="3" font-weight="600">RESEARCHER · CUHK · HONG KONG</text>
+    <text x="58" y="140" fill="#f5f8ff" font-size="50" font-weight="700">Mohammadhossein</text>
+    <text x="58" y="196" fill="#f5f8ff" font-size="50" font-weight="700">Mohammadnia</text>
+    <text x="60" y="242" fill="#c9d6ea" font-size="21">InSAR  ·  Volcano Geodesy  ·  Physical Modelling</text>
+    <text x="60" y="282" fill="#7f93b3" font-size="15">Reading the Earth's surface from space to see what moves beneath it</text>
+  </g>
+</svg>
